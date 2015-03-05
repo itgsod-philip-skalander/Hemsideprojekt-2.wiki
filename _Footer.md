@@ -1,1 +1,1 @@
-[<h3>Planering<h3>](https://github.com/itgsod-philip-skalander/Hemsideprojekt-2/wiki/Planering)
+[Planering](https://github.com/itgsod-philip-skalander/Hemsideprojekt-2/wiki/Planering)
