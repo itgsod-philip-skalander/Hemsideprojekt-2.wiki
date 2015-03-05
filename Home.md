@@ -2,4 +2,4 @@
 ***
 <h5>[Planering](https://github.com/itgsod-philip-skalander/Hemsideprojekt-2/wiki/Planering)<h5>
 
-[Philip Skålander](https://avatars1.githubusercontent.com/u/8875274?v=3&s=460)
+![Philip Skålander](https://avatars1.githubusercontent.com/u/8875274?v=3&s=460)
