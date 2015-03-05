@@ -1,1 +1,1 @@
-<h5>Welcome to the Hemsideprojekt-2 wiki by Philip Skålander!<h5>
+<h4>Welcome to the Hemsideprojekt-2 wiki by Philip Skålander!<h4>
