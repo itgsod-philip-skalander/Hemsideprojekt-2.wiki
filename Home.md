@@ -1,1 +1,3 @@
 <h4>Welcome to the Hemsideprojekt-2 wiki by Philip Skålander!<h4>
+
+[Planering](https://github.com/itgsod-philip-skalander/Hemsideprojekt-2/wiki/Planering)
