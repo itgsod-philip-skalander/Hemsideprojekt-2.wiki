@@ -1,5 +1,5 @@
 <h4>Kundbeskrivning</h4>
-Architecture University är ett universitet som ligger i Californien i USA. Dem inriktar sig på arkitektur och digitalt skapande. Vilket innebär mycket CAD och Photoshop. A.U är en av USA's största universitet och vill ha en seriös och stilren.
+Architecture University är ett universitet som ligger i Californien i USA. Dem inriktar sig på arkitektur och digitalt skapande. Vilket innebär mycket CAD och Photoshop. A.U är en av USA's största universitet och vill ha en seriös och stilren hemsida.
 
 <h4>Målgrupper</h4>
 Målgrupperna är personer runt 18-22 års-åldern då det är den åldern de flesta söker in på ett universitet. Det är elever som vill söka till universitetet men även elever som redan går på universitetet som ska använda sidan. Det ska vara allt mellan att kontakta till att kolla scheman. Sidan ska ha allt eleverna behöver. Målet med sidan är att elever som går på skolan snabbt ska kunna få information om nyheter, men även att elever som inte går på universitetet ska få en bra syn på skolan och ska kunna lätt orientera sig.
