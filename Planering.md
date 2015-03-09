@@ -25,6 +25,8 @@ https://www.google.se/search?q=ruby+mine&es_sm=119&source=lnms&tbm=isch&sa=X&ei=
 
 https://www.google.se/search?q=ruby+mine&es_sm=119&source=lnms&tbm=isch&sa=X&ei=TGL4VNqqCePgywOZlYL4CQ&ved=0CAgQ_AUoAg&biw=1280&bih=605#tbm=isch&q=geometry+grid&imgdii=_&imgrc=-ShohHnfjDRlRM%253A%3BDnFiiXHLRlNaYM%3Bhttp%253A%252F%252Fpixabay.com%252Fstatic%252Fuploads%252Fphoto%252F2012%252F04%252F16%252F11%252F33%252Fglobe-35588_640.png%3Bhttp%253A%252F%252Fpixabay.com%252Fen%252Fphotos%252Fcoordinates%252F%3B640%3B639
 
+https://www.google.se/search?q=ruby+mine&es_sm=119&source=lnms&tbm=isch&sa=X&ei=TGL4VNqqCePgywOZlYL4CQ&ved=0CAgQ_AUoAg&biw=1280&bih=605#tbm=isch&q=geometry+grid&imgdii=_&imgrc=UhuNZ2d3izMyOM%253A%3BWGHchbCXkr-nzM%3Bhttps%253A%252F%252Fgakkidesign.files.wordpress.com%252F2010%252F07%252Fpicture-6.png%3Bhttps%253A%252F%252Fgakkidesign.wordpress.com%252F2010%252F07%252F28%252Fgk08-geometry-of-a-typeface%252F%3B1191%3B327
+
 
 <h4>CRAP, Rule of Thirds och Färgtema</h4>
 
