@@ -27,8 +27,9 @@ https://www.google.se/search?q=ruby+mine&es_sm=119&source=lnms&tbm=isch&sa=X&ei=
 
 https://www.google.se/search?q=ruby+mine&es_sm=119&source=lnms&tbm=isch&sa=X&ei=TGL4VNqqCePgywOZlYL4CQ&ved=0CAgQ_AUoAg&biw=1280&bih=605#tbm=isch&q=geometry+grid&imgdii=_&imgrc=UhuNZ2d3izMyOM%253A%3BWGHchbCXkr-nzM%3Bhttps%253A%252F%252Fgakkidesign.files.wordpress.com%252F2010%252F07%252Fpicture-6.png%3Bhttps%253A%252F%252Fgakkidesign.wordpress.com%252F2010%252F07%252F28%252Fgk08-geometry-of-a-typeface%252F%3B1191%3B327
 
+https://www.google.se/search?q=ruby+mine&es_sm=119&source=lnms&tbm=isch&sa=X&ei=TGL4VNqqCePgywOZlYL4CQ&ved=0CAgQ_AUoAg&biw=1280&bih=605#tbm=isch&q=geometry+grid&imgdii=_&imgrc=WCKNuYBjFVNBqM%253A%3BnrzZR4MoqMptGM%3Bhttp%253A%252F%252Fimage.shutterstock.com%252Fdisplay_pic_with_logo%252F553555%252F553555%252C1314646679%252C3%252Fstock-photo-elegant-detailed-grid-lines-rendered-on-plain-background-on-the-subject-of-science-technologies-83662534.jpg%3Bhttp%253A%252F%252Fwww.shutterstock.com%252Fpic-83662534%252Fstock-photo-elegant-detailed-grid-lines-rendered-on-plain-background-on-the-subject-of-science-technologies.html%3B450%3B358
+
 
 <h4>CRAP, Rule of Thirds och Färgtema</h4>
 
 <h4>Sitemap och Flödesschema</h4>
-
