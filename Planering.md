@@ -14,9 +14,11 @@ Målgrupperna är personer runt 18-22 års-åldern då det är den åldern de fl
 <h4>Scenarios</h4>
 **Brian Johnson** surfar in på U.A's hemsida och får ett bra intryck av den stilrena designen. Han orienterar lätt sig fram till "anmälningsfliken" där han anmäler sig för en intervju. Det kommer upp en ruta där det står att hans meddelande har skickats och att han kommer få ett e-mail om en passande tid för intervjun.
 
-**Emma Williams** tar upp telefonen ur fickan för att kolla nyhetsflödet på skolans hemsida. Hon klickar sig lätt fram för den mobil-anpassade hemsidan till "nyhetsflöde" tabben och kan lätt se att skolans friluftsdag är om 5 dagar. Efter det klickar hon vidare till "schema" tabben där hon ser när hennes lektion börjar. 5 minuter sen, attans tänker hon och springer till lektionssalen.
+**Emma Williams** tar upp telefonen ur fickan för att kolla nyhetsflödet på skolans hemsida. Hon klickar sig lätt fram för den mobil-anpassade hemsidan och kan lätt se att skolans friluftsdag är om 5 dagar. Efter det klickar hon vidare till "schema" tabben där hon ser när hennes lektion börjar. 5 minuter sen, attans tänker hon och springer till lektionssalen.
 
 **Richard Cooper** loggar in på U.A's nya hemsida och blir glatt förvånad över den nya hemsidan. Han tycker den ser snygg ut och klickar sedan vidare till "nyhetsflöde". Till höger ser han en knapp som bara lärare kan se där det står "Add news". Han lägger enkelt till en nyhet på nyhetsflödet och eleverna kan nu enkelt se att friluftsdagen är om en vecka.
+
+**Brian Johnson** vill se hur skolan ser ut innan han anmäler sig. Så han surfar in på U.A's hemsida och klickar på knappen "Galleri". Han får in ett snyggt stilrent galleri där han enkelt kan se hur skolan ser ut. 
 
 <h4>Mockup</h4>
 https://www.google.se/search?q=ruby+mine&es_sm=119&source=lnms&tbm=isch&sa=X&ei=TGL4VNqqCePgywOZlYL4CQ&ved=0CAgQ_AUoAg&biw=1280&bih=605#tbm=isch&q=cad+geometry+grid&imgdii=_&imgrc=MUr9-JXoU2ELOM%253A%3BE7YrrI7jDbm6QM%3Bhttps%253A%252F%252Fsketching4ids.files.wordpress.com%252F2010%252F11%252Fcomplex01a.jpg%253Fw%253D420%3Bhttps%253A%252F%252Fsketching4ids.wordpress.com%252Fcomplex-geometry%252F%3B420%3B274
