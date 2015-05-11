@@ -1,9 +1,11 @@
-Planeringen: Det kändes riktigt bra när vi planerade hemsidan. Vilka målgrupper och vad för slags företag Restaurang Tranan skulle vara. Vi fick till en riktigt bra plan och allt rullade på. Vi fick till några riktigt bra scenarios för att sedan kunna hjälpa oss göra våra Mockups. Det var här saker började gå snett märkte jag i slutändan. Jag tycker vi stressade oss fram väldigt mycket genom Mockups-fasen. Vi borde ha experimenterat oss fram olika förslag, men istället så fick vi till en hyfsat bra layout på första försöket också gick vi för den.
+Planeringen: 
 
-Det här gjorde att vi tog det första bästa vi skapade och brydde oss inte om vad vi annars skulle kunnat komma på. Vi borde verkligen experimenterat mer med Mockupsen och få flera alternativ. Det skulle göra så att vi insåg att det fanns andra lösningar och sett att utveckla en simpel men effektiv hemsida åt våra målgrupper.
 
-Kommunikation: Kommunikationen var KATASTROFAL, oj, oj, oj, vad vi misslyckades med den delen. Det var väldigt ofta vi inte var i skolan samtidigt. Nästan hela tiden. Vi kunde ha använt oss av hjälpmedel som Skype, SMS eller Facebook så vi kunde hållit kontakten även fast någon var hemma. Även fast vi hade dålig kommunikation tror jag inte att det var därför resultatet blev som det blev.
 
-Resultatet: Jag blev inte nöjd med vårt resultat. Jag tycker vi kunde experimenterat fram andra lösningar för en simpel men ändå effektiv hemsida än den vi gjorde. Om man ska vara specifik så gillar jag inte att det fanns subheaders som meny, öppetider, karta osv. Jag skulle velat nu i efterhand haft en lång sida där ett javascript bläddrade ned åt en. Där man kunde haft öppetider i någon snygg tabell vid sidan om istället för en hel sida. Det blev väldigt mycket tomrum på sidan vi utvecklade.
+Kommunikation: 
 
-Vad kan förbättras: Varför resultatet blev som det blev är på grund av Mockupsen tror jag. Vi utvecklade dem för snabbt och fick något slags tunnelseende att det var den enda lösningen till problemet. Till nästa gång kommer jag absolut ha mer respekt för Mockupsen och experimentera mycket mer. En annan sak som kan förbättras är att hantera tomrummen. Jag antar att vår kund, Restaurang Tranan skulle kunna fylla tomrummen med ytterligare information som dem skulle vilja lägga till, men om dem inte vill det blir det alldeles för mycket tomrum. Det ser simpelt ut och hemsidan är effektiv, men det är absolut inte det bästa layouten för en simpel men effektiv hemsida.
+
+Resultatet: 
+
+
+Vad kan förbättras: 
